@@ -72,7 +72,7 @@ services:
       - internal
     env_file:
       - .env
-    restart: on-failure
+    restart: always
 
   worker:
     <<: *taskiq
